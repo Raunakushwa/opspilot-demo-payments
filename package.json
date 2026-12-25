@@ -1,0 +1,9 @@
+{
+  "name": "opspilot-demo-payments",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Fictional payment service used by the OpsPilot demo",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
